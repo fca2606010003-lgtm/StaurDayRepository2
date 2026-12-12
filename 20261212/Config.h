@@ -53,6 +53,10 @@ namespace Config
 	{
 		return GetColor(BAR_COLOR_R, BAR_COLOR_G, BAR_COLOR_B);
 	}
+	inline unsigned int GetBlockColor()
+	{
+		return GetColor(BLOCK_COLOR_R, BLOCK_COLOR_G, BLOCK_COLOR_B);
+	}
 	inline unsigned int GetSpecular()
 	{
 		return GetColor(SPECULAR_COLOR_R, SPECULAR_COLOR_G, SPECULAR_COLOR_B);
